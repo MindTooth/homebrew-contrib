@@ -1,8 +1,8 @@
 class Wolfictl < Formula
   desc "CLI used to work with the Wolfi OSS project"
   homepage "https://github.com/wolfi-dev/wolfictl"
-  url "https://github.com/wolfi-dev/wolfictl/archive/refs/tags/v0.39.33.tar.gz"
-  sha256 "a744a861e5fdc3ddf7dd947b91f819873fd31ddbaf0287d71353b23f0b40ffb6"
+  url "https://github.com/wolfi-dev/wolfictl/archive/refs/tags/v0.39.34.tar.gz"
+  sha256 "4fb0d9df3ba0f3f9ed4c3a58093f9a2fad99f7e4e1bba9f0c1b5bf820547810b"
   license "Apache-2.0"
   head "https://github.com/wolfi-dev/wolfictl.git", branch: "main"
 
